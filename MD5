@@ -1,0 +1,12 @@
+0fc0c42bdea065350b7e1fa4bd0b187a *DESCRIPTION
+89c1e8f81d65e3454d6225273943ec4c *NAMESPACE
+04a4ba4272564e3d5d9e59def20a000c *NEWS.md
+01ff8df27b42dbbb4546e5eab513732f *R/analyzer.R
+a6dcdf5dfe0d03eef7e149e0fe983e87 *R/graph.R
+38e75b781ee83eaa65e54cd9d564f727 *R/parser.R
+f6b6adc9423dc1918484ffd7f6c2c760 *README.md
+7a50284e04017498d237c3586740952e *man/analyze_internal_dependencies_multi.Rd
+ba884240970032be19f603644f1516ff *man/get_all_expressions.Rd
+e0cd6e0509553bd9134118417fa509ab *man/get_r_files.Rd
+dd968052d5808607cbe92a8c0da49a29 *man/plot_dependency_graph.Rd
+dc1a0c5ce4a3255fcd9cbe74cf8372ef *man/plot_interactive_dependency_graph.Rd
