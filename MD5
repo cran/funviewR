@@ -1,10 +1,10 @@
-0fc0c42bdea065350b7e1fa4bd0b187a *DESCRIPTION
+aceab755eddf65bb2c66fad00bd7fe29 *DESCRIPTION
 89c1e8f81d65e3454d6225273943ec4c *NAMESPACE
-04a4ba4272564e3d5d9e59def20a000c *NEWS.md
+6438dcb38b499f49122efa677a284bd8 *NEWS.md
 01ff8df27b42dbbb4546e5eab513732f *R/analyzer.R
-a6dcdf5dfe0d03eef7e149e0fe983e87 *R/graph.R
+9510fb885eaf00942f23ac7aad1d2ce2 *R/graph.R
 38e75b781ee83eaa65e54cd9d564f727 *R/parser.R
-f6b6adc9423dc1918484ffd7f6c2c760 *README.md
+0bc8544aaf1ec77ad6a256313800c1e7 *README.md
 7a50284e04017498d237c3586740952e *man/analyze_internal_dependencies_multi.Rd
 ba884240970032be19f603644f1516ff *man/get_all_expressions.Rd
 e0cd6e0509553bd9134118417fa509ab *man/get_r_files.Rd
